@@ -17,7 +17,7 @@ If you are a hobbyist/student writing embedded code, a common cheap test is runn
 - [The GitHub Action](https://github.com/hilshare/action), with the exit codes and the limits.
 - [The boards, live](https://hilshare.dev).
 - [Discussions](https://github.com/orgs/hilshare/discussions): show what you made in Show and tell,
-  ask in Q&A, and read my Build log.
+  and ask in Q&A.
 
 The boards: a Nucleo-F411RE, a Raspberry Pi Pico 2, a XIAO ESP32-C3, an nRF52840-DK and a
 Nucleo-H753ZI. Each one runs a Tock kernel, a small operating system that keeps your code away from
