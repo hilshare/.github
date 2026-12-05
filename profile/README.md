@@ -40,4 +40,7 @@ Nucleo-H753ZI. Each one runs [Tock](https://github.com/tock/tock), an embedded o
 written in Rust. Tock keeps each app in its own memory with the memory protection hardware of the
 chip. If your app crashes, only your app stops, and the board stays up for the next person.
 
+The kernel on the boards is my own build of Tock, and its source isn't public yet. Opening it up
+is next on my list, so you can read exactly what runs under your app.
+
 Built and run by [Anmol Kathail](https://github.com/kmolan).
