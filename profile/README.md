@@ -4,7 +4,17 @@
 
 Five dev boards on a Raspberry Pi 500 at my home, free for your GitHub Actions. Push your Rust, C
 or C++ code, and a GitHub workflow runs it on each board. When the queue is empty, the results of
-all five boards are on your commit in about 2 to 3 minutes.
+all five boards are on your commit in about 2 to 3 minutes. You don't need a board, a toolchain
+or a secret.
+
+Every run gives you a table like this one, with the time of each check on each board. These are
+real figures from [the examples](https://github.com/hilshare/examples), in microseconds:
+
+| Check | Nucleo-F411RE | Pico 2 | XIAO ESP32-C3 | nRF52840-DK | Nucleo-H753ZI |
+|---|---:|---:|---:|---:|---:|
+| SHA-256 of 4 KB, RustCrypto | 1,926 | 1,527 | 2,473 | 5,710 | 331 |
+| AES-128 of 4 KB, Mbed TLS | 4,741 | 2,351 | 2,437 | 11,723 | 1,540 |
+| 256-point real FFT, KISS FFT | 3,070 | 2,272 | 3,754 | 11,548 | 631 |
 
 - Make your own repo from a template in one click:
   [Rust](https://github.com/new?template_name=template-rust&template_owner=hilshare) or
