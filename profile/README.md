@@ -20,16 +20,17 @@ real figures from [the examples](https://github.com/hilshare/examples), in micro
 
 | Check | Nucleo-F411RE | Pico 2 | XIAO ESP32-C3 | nRF52840-DK | Nucleo-H753ZI |
 |---|---:|---:|---:|---:|---:|
-| SHA-256 of 4 KB, RustCrypto | 1,926 | 1,527 | 2,473 | 5,710 | 331 |
-| AES-128 of 4 KB, Mbed TLS | 4,741 | 2,351 | 2,437 | 11,723 | 1,540 |
-| 256-point real FFT, KISS FFT | 3,070 | 2,272 | 3,754 | 11,548 | 631 |
+| Orientation from 400 IMU samples, x-io Fusion | 1,966 | 1,153 | 33,463 | 3,235 | 380 |
+| Kalman filter, 200 steps, `adskalman` | 5,530 | 3,627 | 59,489 | 9,981 | 997 |
+| A* path across a 64×64 grid map, plain Rust | 11,609 | 6,604 | 6,142 | 19,655 | 1,768 |
 
 - Make your own repo from a template in one click:
   [Rust](https://github.com/new?template_name=template-rust&template_owner=hilshare) or
   [C and C++](https://github.com/new?template_name=template-cpp&template_owner=hilshare). Or read
   the [Rust template](https://github.com/hilshare/template-rust) and the
   [C++ template](https://github.com/hilshare/template-cpp) first.
-- [Six examples](https://github.com/hilshare/examples), each with a real library, on the five boards.
+- [Six examples](https://github.com/hilshare/examples) on the five boards: sensor fusion, a Kalman
+  filter and plain algorithms, in Rust and C++.
 - [The GitHub Action](https://github.com/hilshare/action), with the exit codes and the limits.
 - [The boards, live](https://hilshare.dev).
 - [Discussions](https://github.com/orgs/hilshare/discussions): show what you made in Show and tell,
