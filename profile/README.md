@@ -33,8 +33,9 @@ real figures from [the examples](https://github.com/hilshare/examples), in micro
   filter and plain algorithms, in Rust and C++.
 - [The GitHub Action](https://github.com/hilshare/action), with the exit codes and the limits.
 - [The boards, live](https://hilshare.dev).
-- [Discussions](https://github.com/orgs/hilshare/discussions): show what you made in Show and tell,
-  and ask in Q&A.
+- [Show and tell](https://github.com/hilshare/show-and-tell): send what you made, and I pick five
+  favorites each month.
+- [Discussions](https://github.com/orgs/hilshare/discussions): ask in Q&A.
 
 The boards: a Nucleo-F411RE, a Raspberry Pi Pico 2, a XIAO ESP32-C3, an nRF52840-DK and a
 Nucleo-H753ZI. Each one runs [Tock](https://github.com/tock/tock), an embedded operating system
