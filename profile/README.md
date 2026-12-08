@@ -13,7 +13,7 @@ If you are a hobbyist/student writing embedded code, a common cheap test is runn
 
 For people who'd rather not deal with that, I figured heck, why don't I put five different boards on a Pi and open it to the world? Did I mention it's FREE?
 
-I connected it to github actions so you can natively add it as a simple CI step in your pipelines. To the end user, the experience is the same as any other pipeline step - you define your tests and HILShare takes care of the rest. It queues your stuff on your desired list of boards, runs it, and gives you the pass/fail results directly on your pipeline. You can monitor the queue here: https://hilshare.dev/
+I connected it to GitHub Actions so you can natively add it as a simple CI step in your pipelines. To the end user, the experience is the same as any other pipeline step - you define your tests and HILShare takes care of the rest. It queues your stuff on your desired list of boards, runs it, and gives you the pass/fail results directly on your pipeline. You can monitor the queue at [hilshare.dev](https://hilshare.dev).
 
 Every run gives you a table like this one, with the time of each check on each board. These are
 real figures from [the examples](https://github.com/hilshare/examples), in microseconds:
@@ -23,6 +23,13 @@ real figures from [the examples](https://github.com/hilshare/examples), in micro
 | Orientation from 400 IMU samples, x-io Fusion | 1,966 | 1,153 | 33,463 | 3,235 | 380 |
 | Kalman filter, 200 steps, `adskalman` | 5,530 | 3,627 | 59,489 | 9,981 | 997 |
 | A* path across a 64×64 grid map, plain Rust | 11,609 | 6,604 | 6,142 | 19,655 | 1,768 |
+
+And here's how it shows up in your workflow run, from the template's one check:
+
+![The HILShare step summary of a template run: all 5 boards passed, with the time of crc32 on each board](step-summary.png)
+
+Before you jump in: your app gets the CPU and memory of each board, but no GPIO or other
+peripherals, so it's for compute code. And your GitHub account has to be at least 30 days old.
 
 - Make your own repo from a template in one click:
   [Rust](https://github.com/new?template_name=template-rust&template_owner=hilshare) or
