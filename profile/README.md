@@ -26,7 +26,7 @@ real figures from [the examples](https://github.com/hilshare/examples), in micro
 
 And here's how it shows up in your workflow run, from the template's one check:
 
-![The HILShare step summary of a template run: all 5 boards passed, with the time of crc32 on each board](step-summary.png)
+![The HILShare step summary of a template run: all 5 boards passed, with the time of fibonacci on each board](step-summary.png)
 
 Before you jump in: your app gets the CPU and memory of each board, but no GPIO or other
 peripherals, so it's for compute code. And your GitHub account has to be at least 30 days old.
