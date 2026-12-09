@@ -29,13 +29,14 @@ And here's how it shows up in your workflow run, from the template's one check:
 ![The HILShare step summary of a template run: all 5 boards passed, with the time of fibonacci on each board](step-summary.png)
 
 Before you jump in: your app gets the CPU and memory of each board, but no GPIO or other
-peripherals, so it's for compute code. And your GitHub account has to be at least 30 days old.
+peripherals, so it's for compute code. Your GitHub account has to be at least 30 days old. And the
+boards are open every day from 8 AM to 2 PM US Central time, while I'm home to keep an eye on them.
 
-- Make your own repo from a template in one click:
+- Start from a template: open the [Rust template](https://github.com/hilshare/template-rust) or
+  the [C++ template](https://github.com/hilshare/template-cpp) and hit "Use this template". Signed
+  in already? Make your repo in one click:
   [Rust](https://github.com/new?template_name=template-rust&template_owner=hilshare) or
-  [C and C++](https://github.com/new?template_name=template-cpp&template_owner=hilshare). Or read
-  the [Rust template](https://github.com/hilshare/template-rust) and the
-  [C++ template](https://github.com/hilshare/template-cpp) first.
+  [C and C++](https://github.com/new?template_name=template-cpp&template_owner=hilshare).
 - [Six examples](https://github.com/hilshare/examples) on the five boards: sensor fusion, a Kalman
   filter and plain algorithms, in Rust and C++.
 - [The GitHub Action](https://github.com/hilshare/action), with the exit codes and the limits.
