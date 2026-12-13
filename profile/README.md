@@ -15,6 +15,12 @@ For people who'd rather not deal with that, I figured heck, why don't I put five
 
 I connected it to GitHub Actions so you can natively add it as a simple CI step in your pipelines. To the end user, the experience is the same as any other pipeline step - you define your tests and HILShare takes care of the rest. It queues your stuff on your desired list of boards, runs it, and gives you the pass/fail results directly on your pipeline. You can monitor the queue at [hilshare.dev](https://hilshare.dev).
 
+Start from a template: open the [Rust template](https://github.com/hilshare/template-rust) or
+  the [C++ template](https://github.com/hilshare/template-cpp) and hit "Use this template". Signed
+  in already? Make your repo in one click:
+  [Rust](https://github.com/new?template_name=template-rust&template_owner=hilshare) or
+  [C and C++](https://github.com/new?template_name=template-cpp&template_owner=hilshare).
+
 Every run gives you a table like this one, with the time of each check on each board. These are
 real figures from [the examples](https://github.com/hilshare/examples), in microseconds:
 
@@ -32,11 +38,6 @@ Before you jump in: your app gets the CPU and memory of each board, but no GPIO 
 peripherals, so it's for compute code. Your GitHub account has to be at least 30 days old. And the
 boards are open every day from 8 AM to 2 PM US Central time, while I'm home to keep an eye on them.
 
-- Start from a template: open the [Rust template](https://github.com/hilshare/template-rust) or
-  the [C++ template](https://github.com/hilshare/template-cpp) and hit "Use this template". Signed
-  in already? Make your repo in one click:
-  [Rust](https://github.com/new?template_name=template-rust&template_owner=hilshare) or
-  [C and C++](https://github.com/new?template_name=template-cpp&template_owner=hilshare).
 - [Six examples](https://github.com/hilshare/examples) on the five boards: sensor fusion, a Kalman
   filter and plain algorithms, in Rust and C++.
 - [The GitHub Action](https://github.com/hilshare/action), with the exit codes and the limits.
