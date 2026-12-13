@@ -23,9 +23,9 @@ real figures from [the examples](https://github.com/hilshare/examples), in micro
 
 | Check | Nucleo-F411RE | Pico 2 | XIAO ESP32-C3 | nRF52840-DK | Nucleo-H753ZI |
 |---|---:|---:|---:|---:|---:|
-| Orientation from 400 IMU samples, x-io Fusion | 1,966 | 1,153 | 33,463 | 3,235 | 380 |
-| Kalman filter, 200 steps, `adskalman` | 5,530 | 3,627 | 59,489 | 9,981 | 997 |
-| A* path across a 64×64 grid map, plain Rust | 11,609 | 6,604 | 6,142 | 19,655 | 1,768 |
+| Orientation from 400 IMU samples, x-io Fusion | 1,887 | 1,141 | 33,415 | 3,146 | 368 |
+| Kalman filter, 200 steps, `adskalman` | 4,849 | 2,729 | 62,531 | 10,330 | 757 |
+| A* path across a 64×64 grid map, plain Rust | 12,570 | 6,979 | 6,511 | 21,305 | 1,968 |
 
 And here's how it shows up in your workflow run, from the template's one check:
 
