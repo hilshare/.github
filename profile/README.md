@@ -7,6 +7,9 @@ or C++ code, and a GitHub workflow runs it on each board. When the queue is empt
 all five boards are on your commit in about 2 to 3 minutes. You don't need a board, a toolchain
 or a secret.
 
+New here? [hilshare.github.io](https://hilshare.github.io) is the quick tour: how to start, what
+runs on the boards, and what doesn't.
+
 ![The Raspberry Pi 500, the USB hub and the five dev boards on my desk](boards.jpg)
 
 If you are a hobbyist/student writing embedded code, a common cheap test is running it on emulation. What you _really_ want is to run on real hardware. But access to hardware takes money, time and other setup costs upfront.
