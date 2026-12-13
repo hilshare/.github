@@ -7,9 +7,6 @@ or C++ code, and a GitHub workflow runs it on each board. When the queue is empt
 all five boards are on your commit in about 2 to 3 minutes. You don't need a board, a toolchain
 or a secret.
 
-New here? [hilshare.github.io](https://hilshare.github.io) is the quick tour: how to start, what
-runs on the boards, and what doesn't.
-
 ![The Raspberry Pi 500, the USB hub and the five dev boards on my desk](boards.jpg)
 
 If you are a hobbyist/student writing embedded code, a common cheap test is running it on emulation. What you _really_ want is to run on real hardware. But access to hardware takes money, time and other setup costs upfront.
@@ -47,6 +44,7 @@ boards are open every day from 8 AM to 2 PM US Central time, while I'm home to k
 - [Show and tell](https://github.com/hilshare/show-and-tell): send what you made, and I pick five
   favorites each month.
 - [Discussions](https://github.com/orgs/hilshare/discussions): ask in Q&A.
+- [Website](https://hilshare.github.io) so you can share this this project with others :)
 
 The boards: a Nucleo-F411RE, a Raspberry Pi Pico 2, a XIAO ESP32-C3, an nRF52840-DK and a
 Nucleo-H753ZI. Each one runs [Tock](https://github.com/tock/tock), an embedded operating system
